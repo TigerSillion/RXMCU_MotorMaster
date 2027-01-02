@@ -6,7 +6,7 @@
 
 这个仓库实现的是这样的 **Windows 上位机**：应用名 MotorDebugStudio，使用 WPF、ScottPlot 和一套 RX26T UART5 自定义二进制协议。它不是电机 FOC 固件，不是 Modbus 主站，也不依赖调试器直接读内存。PC 仅向目标发送协议规定的请求，由目标固件决定是否接受、返回什么数据。仓库没有 MCU 固件、板级原理图或实际串口抓包；本文的字节示例、速率与界面示意均由当前源码计算或重画，而非宣称实测。
 
-![源代码所对应的三栏调试界面示意](docs/assets/gui-layout.svg)
+![源代码所对应的三栏调试界面示意](docs/assets/gui-layout-zh.svg)
 
 ## 1. 从工作台到第一条变量
 
@@ -42,7 +42,7 @@ dotnet run --project .\MotorDebugStudio.csproj
 
 ## 2. 两个字节流共用一条串口，怎么不串台？
 
-![请求应答与异步事件的实际数据通路](docs/assets/transport-flow.svg)
+![请求应答与异步事件的实际数据通路](docs/assets/transport-flow-zh.svg)
 
 调用顺序由 [MainViewModel](ViewModels/MainViewModel.cs) 组装：默认实例化 UartTransport，而不是 TransportSimulator；Connection 打开串口后 HELLO，成功才启动约 800 ms 心跳。当前顶栏仅显示连接状态与采样率，HELLO 能力/心跳明细因 _verboseLinkLogs=false 隐藏（失败的协议日志仍可见）。注意 `UartTransport.ConnectAsync` 在 HELLO 前已发布 Connected，MainViewModel 收到 Connected 即异步触发 RefreshLayout 和 RefreshAll；因此不能假设第一个出线帧一定是 HELLO。从协议分析角度，必须能处理多个未完成请求。
 
@@ -69,7 +69,7 @@ dotnet run --project .\MotorDebugStudio.csproj
 
 ### 拿一帧真正算一遍
 
-![HELLO的实际字节与CRC范围示意](docs/assets/uart-frame.svg)
+![HELLO的实际字节与CRC范围示意](docs/assets/uart-frame-zh.svg)
 
 名字叫 UART5 protocol v1.0，但 [UartFrameCodec.ProtocolVersion](Services/UartFrameCodec.cs) 的 header VER 实际为 **0x02**。HELLO response 中的 proto_ver 是另一独立 u16 值，不应直接等同于 header VER。接收代码当前也未显式校验 VER。16 位字段与 CRC 采用 little-endian，浮点型在 Windows 主机以 BitConverter 解释为 IEEE754 单精度 little-endian。
 

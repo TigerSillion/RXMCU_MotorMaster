@@ -1,0 +1,20 @@
+<svg role="img" aria-label="HELLO 请求：字节、偏移与 CRC 覆盖范围" xml:lang="zh-CN" xmlns="http://www.w3.org/2000/svg" width="1000" height="415" viewBox="0 0 1000 415">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1000" height="415" rx="20" fill="#f8fafc"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial,sans-serif" fill="#172554"><text x="26" y="35" font-size="23" font-weight="bold">HELLO 请求：字节、偏移与 CRC 覆盖范围</text><text x="26" y="60" font-size="14">UART5 自定义协议标记 v1.0；实际帧头 VER = 02</text></g>
+<g font-family="monospace, Noto Sans CJK SC, Microsoft YaHei, monospace" text-anchor="middle" font-size="15">
+<g fill="#dbeafe" stroke="#93c5fd"><rect x="25" y="88" width="140" height="86" rx="8"/><rect x="172" y="88" width="72" height="86" rx="8"/><rect x="251" y="88" width="72" height="86" rx="8"/><rect x="330" y="88" width="134" height="86" rx="8"/><rect x="471" y="88" width="134" height="86" rx="8"/><rect x="612" y="88" width="134" height="86" rx="8"/></g>
+<rect x="753" y="88" width="94" height="86" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/><rect x="854" y="88" width="121" height="86" rx="8" fill="#ffedd5" stroke="#fdba74"/>
+<g fill="#0f172a"><text x="95" y="112">SOF</text><text x="95" y="140" font-size="20">55 AA</text><text x="95" y="162">0..1</text>
+<text x="208" y="112">VER</text><text x="208" y="140" font-size="20">02</text><text x="208" y="162">2</text>
+<text x="287" y="112">TYPE</text><text x="287" y="140" font-size="20">01</text><text x="287" y="162">3</text>
+<text x="397" y="112">SEQ</text><text x="397" y="140" font-size="20">01 00</text><text x="397" y="162">4..5</text>
+<text x="538" y="112">CMD</text><text x="538" y="140" font-size="20">01 00</text><text x="538" y="162">6..7</text>
+<text x="679" y="112">LEN</text><text x="679" y="140" font-size="20">00 00</text><text x="679" y="162">8..9</text>
+<text x="800" y="112">PAYLOAD</text><text x="800" y="140">空</text><text x="800" y="162">0 B</text>
+<text x="914" y="112">CRC16 LE</text><text x="914" y="140" font-size="20">ED 35</text><text x="914" y="162">10..11</text></g></g>
+<path d="M172 183v16h675v-16" stroke="#0f766e" stroke-width="3" fill="none"/>
+<text x="509" y="225" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial,sans-serif" font-size="18" text-anchor="middle" fill="#0f766e">CRC 输入：02 01 01 00 01 00 00 00</text>
+<path d="M509 237v35" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial,sans-serif"><rect x="250" y="277" width="520" height="74" rx="12" fill="#0f766e"/><text x="510" y="306" text-anchor="middle" font-size="20" fill="white" font-weight="bold">CRC-16/CCITT-FALSE = 0x35ED</text><text x="510" y="333" text-anchor="middle" font-size="16" fill="#d1fae5">多项式 0x1021 · 初值 0xFFFF · 不反射 / 无输出异或</text>
+<text x="26" y="389" font-size="15" fill="#475569">总计 12 B；SOF 与 CRC 字节自身不参与 CRC 计算。离线算例，非实测数据包。</text></g></svg>

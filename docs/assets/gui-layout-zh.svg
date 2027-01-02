@@ -1,0 +1,17 @@
+<svg role="img" aria-label="RXMCU MotorMaster · 界面示意图" xml:lang="zh-CN" xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" rx="20" fill="#e2e8f0"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial,sans-serif" fill="#0f172a"><text x="26" y="34" font-size="23" font-weight="bold">RXMCU MotorMaster · 界面示意图</text><text x="26" y="58" font-size="14" fill="#475569">依据 MainWindow.xaml 重绘并翻译界面文字；不是截图或硬件实测记录。</text>
+<rect x="23" y="74" width="954" height="37" rx="6" fill="#fff"/><text x="39" y="98" font-size="16">文件  帮助      RX26T Motor Debug Studio</text><text x="951" y="98" text-anchor="end" font-size="14" fill="#64748b">状态 · 采样频率 Hz</text>
+<rect x="23" y="121" width="238" height="340" rx="9" fill="#fff"/><rect x="272" y="121" width="430" height="340" rx="9" fill="#fff"/><rect x="713" y="121" width="264" height="340" rx="9" fill="#fff"/>
+<rect x="263" y="126" width="7" height="330" rx="3" fill="#94a3b8"/><rect x="704" y="126" width="7" height="330" rx="3" fill="#94a3b8"/>
+<g font-weight="bold" font-size="17"><text x="35" y="147">变量表</text><text x="289" y="147">ScottPlot 示波器</text><text x="729" y="147">示波器控制</text></g>
+<g font-size="13"><rect x="35" y="159" width="214" height="30" rx="4" fill="#f1f5f9"/><text x="42" y="179" fill="#64748b">搜索名称 / 地址 / 类型</text>
+<text x="39" y="216">自动 | 名称 | 地址 | 类型</text><path d="M35 227H248 M35 268H248 M35 309H248" stroke="#cbd5e1"/><text x="39" y="248">读值 · 目标值 · 可写</text><text x="39" y="289">单位 · 状态 · 备注</text>
+<rect x="35" y="339" width="214" height="33" rx="4" fill="#dbeafe"/><text x="42" y="360">全部读取 / 读取选中 / 自动</text><rect x="35" y="380" width="214" height="33" rx="4" fill="#fef3c7"/><text x="42" y="401">写入选中</text><text x="39" y="438">自动刷新 / 500 ms</text>
+<rect x="289" y="169" width="394" height="238" rx="7" fill="#f8fafc" stroke="#cbd5e1"/><path d="M314 190V379H672M314 236H672 M314 283H672 M314 330H672" stroke="#cbd5e1" fill="none"/>
+<path d="M315 286 Q350 207 385 286 T455 286 T525 286 T595 286 T665 286" fill="none" stroke="#0284c7" stroke-width="3"/><path d="M315 292 Q340 340 365 292 T415 292 T465 292 T515 292 T565 292 T615 292 T665 292" fill="none" stroke="#0d9488" stroke-width="3"/>
+<text x="490" y="397" text-anchor="middle" fill="#64748b">示例曲线 · 横轴 = 采样序号</text><text x="289" y="438">采样率 · 丢包 · 缓冲 · 延迟</text>
+<rect x="728" y="159" width="232" height="30" rx="4" fill="#dbeafe"/><text x="735" y="179">运行 / 停止 / 刷新布局</text><text x="729" y="215" font-weight="bold">连接</text><text x="729" y="238">COM / 波特率 / 连接 / 断开</text>
+<text x="729" y="266" font-weight="bold">CCRX MAP</text><text x="729" y="288">MAP… / 导入 / 刷新地址</text><text x="729" y="319" font-weight="bold">自定义变量</text><text x="729" y="342">名称、地址、类型、单位、备注、可写</text><rect x="728" y="352" width="232" height="30" rx="4" fill="#dbeafe"/><text x="735" y="371">添加自定义变量</text>
+<text x="729" y="407" font-weight="bold">命令</text><text x="729" y="435">运行 · 停止 · 复位 · 切换</text></g>
+<rect x="23" y="465" width="954" height="6" rx="3" fill="#94a3b8"/>
+<rect x="23" y="477" width="954" height="118" rx="9" fill="#fff"/><text x="39" y="501" font-size="15" font-weight="bold">系统日志   |   故障时间线</text><path d="M36 515H965" stroke="#cbd5e1"/><text x="39" y="537" font-size="13">时间戳                  类别                  消息</text><text x="39" y="572" font-size="13" fill="#475569">GridSplitter 保留左:中:右比例（默认 3:7:3）和底部高度（220 px）。</text></g></svg>
